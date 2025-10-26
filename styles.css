@@ -1,0 +1,51 @@
+body {
+     font-family: Arial, sans-serif;
+     background: #f7f7f7;
+     padding: 40px;
+   }
+   
+   .accordion {
+     width: 400px;
+     margin: auto;
+     background: white;
+     border-radius: 10px;
+     overflow: hidden;
+     box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+   }
+   
+   .accordion-item {
+     border-bottom: 1px solid #ddd;
+   }
+   
+   .accordion-title {
+     display: block;
+     padding: 15px 20px;
+     background: #eee;
+     cursor: pointer;
+     font-weight: bold;
+     transition: background 0.3s;
+   }
+   
+   .accordion-title:hover {
+     background: #ddd;
+   }
+   
+   /* Hide the checkbox */
+   .accordion-item input {
+     display: none;
+   }
+   
+   .accordion-content {
+     max-height: 0;
+     overflow: hidden;
+     padding: 0 20px;
+     background: white;
+     transition: all 0.3s ease;
+   }
+   
+   /* Show content when checkbox checked */
+   .accordion-item input:checked ~ .accordion-content {
+     max-height: 200px; /* adjust based on content */
+     padding: 15px 20px;
+   }
+   
